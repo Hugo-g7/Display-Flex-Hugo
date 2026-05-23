@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+}
+
+
+.imagembola {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar {
+    width: 22%;
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    font-family: "Montserrat", sans-serif;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.perfil h2 {
+    font-size: 24px;
+    color: #222;
+    font-family: "Poppins", sans-serif;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    color: black;
+}
+
+.menu a.active {
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    color: #ccb78f;
+}
+
+.newsletter {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsletter h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.input-box {
+    width: 80%;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    padding: 10px 0;
+    outline: none;
+    background: transparent;
+}
+
+.input-box span {
+    color: #777;
+    cursor: pointer;
+}
+
+
+
+.main-right {
+    width: 72%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+}
+
+.imagem {
+    width: 50%;
+}
+
+.imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.conteudo {
+    width: 50%;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    position: relative;
+}
+
+
+.nome-bg {
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    font-family: "Poppins", sans-serif;
+    font-size: 60px;
+    font-weight: 800;
+    color: rgba(0, 0, 0, 0.07);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hello {
+    color: #bdbdbd;
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+.conteudo h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #111;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+}
+
+.conteudo p {
+    font-family: "Montserrat", sans-serif;
+    color: #999;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.7;
+    position: relative;
+    z-index: 1;
+}
+
+.assinatura {
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-size: 40px;
+    font-weight: normal;
+    color: #444;
+    position: relative;
+    z-index: 1;
+}
+
+.social {
+    display: flex;
+    gap: 24px;
+    position: relative;
+    z-index: 1;
+}
+
+.social a {
+    text-decoration: none;
+    color: #111;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #ccb78f;
+}
+
+
+.stats {
+    background: #2b2b2b;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 60px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.stat-num {
+    font-family: "Poppins", sans-serif;
+    font-size: 52px;
+    font-weight: 300;
+    color: #ccb78f;
+    line-height: 1;
+}
+
+.stat-label {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #aaa;
+    max-width: 90px;
+    line-height: 1.5;
+}
+
+
+.instagram {
+    padding: 60px 40px;
+    text-align: center;
+    background: #fff;
+}
+
+.instagram h3 {
+    font-size: 15px;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    color: #333;
+    font-family: "Montserrat", sans-serif;
+}
+
+.insta-grid {
+    display: flex;
+    justify-content: center;
+}
+
+.insta-grid img {
+    width: 20%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.footer {
+    background: #1d1d1d;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px;
+}
+
+.footer-box {
+    width: 33%;
+}
+
+.footer-box h4 {
+    margin-bottom: 30px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 220px;
+}
+
+.footer-grid img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+
+.archives {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #444;
+    color: #bbb;
+    font-family: "Montserrat", sans-serif;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #bbb;
+    line-height: 1.6;
+    font-family: "Montserrat", sans-serif;
+}
